@@ -176306,6 +176306,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28007,28007,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28007,28007,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28007,28007,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28007,28007,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28007,28007,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -176344,6 +176345,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28007,28007,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28007,28007,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28007,28007,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28007,28007,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28007,28007,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -176382,6 +176384,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28007,28007,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28007,28007,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28007,28007,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28007,28007,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28007,28007,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -176420,6 +176423,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28007,28007,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28007,28007,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28007,28007,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28007,28007,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28007,28007,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28007,28007,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -180075,6 +180079,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28049,28049,usdm-counties,2026,Full Season Improved Mixed Pasture,D2b_2026,2026-04-13,2
 28049,28049,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28049,28049,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28049,28049,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28049,28049,usdm-counties,2026,Full Season Improved Pasture,D2a_2026,2026-03-28,1
 28049,28049,usdm-counties,2026,Full Season Improved Pasture,D2b_2026,2026-04-18,2
 28049,28049,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
@@ -180132,6 +180137,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D2b_2026,2026-04-13,2
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28049,28049,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2a_2026,2026-03-28,1
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2b_2026,2026-04-18,2
 28049,28049,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
@@ -180189,6 +180195,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D2b_2026,2026-04-13,2
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2a_2026,2026-03-28,1
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2b_2026,2026-04-18,2
 28049,28049,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
@@ -180246,6 +180253,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28049,28049,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D2b_2026,2026-04-13,2
 28049,28049,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28049,28049,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28049,28049,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28049,28049,usdm-counties-reported,2026,Full Season Improved Pasture,D2a_2026,2026-03-28,1
 28049,28049,usdm-counties-reported,2026,Full Season Improved Pasture,D2b_2026,2026-04-18,2
 28049,28049,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
@@ -182585,6 +182593,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28079,28079,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28079,28079,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-11-16,4
+28079,28079,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28079,28079,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-11-16,4
 28079,28079,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -182623,6 +182632,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28079,28079,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28079,28079,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-11-16,4
+28079,28079,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28079,28079,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-11-16,4
 28079,28079,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -182661,6 +182671,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28079,28079,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28079,28079,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-11-16,4
+28079,28079,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28079,28079,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-11-16,4
 28079,28079,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -182699,6 +182710,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28079,28079,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28079,28079,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-11-16,4
+28079,28079,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28079,28079,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28079,28079,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-11-16,4
 28079,28079,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183359,6 +183371,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28087,28087,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28087,28087,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-11-02,4
+28087,28087,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28087,28087,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-11-02,4
 28087,28087,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183401,6 +183414,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28087,28087,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28087,28087,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-11-02,4
+28087,28087,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28087,28087,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-11-02,4
 28087,28087,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183443,6 +183457,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28087,28087,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28087,28087,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-11-02,4
+28087,28087,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28087,28087,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-11-02,4
 28087,28087,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183485,6 +183500,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28087,28087,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28087,28087,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-11-02,4
+28087,28087,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28087,28087,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28087,28087,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-11-02,4
 28087,28087,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183525,6 +183541,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28089,28089,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28089,28089,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-11-09,4
+28089,28089,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28089,28089,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-11-09,4
 28089,28089,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183565,6 +183582,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28089,28089,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28089,28089,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-11-09,4
+28089,28089,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28089,28089,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-11-09,4
 28089,28089,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183605,6 +183623,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28089,28089,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28089,28089,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-11-09,4
+28089,28089,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28089,28089,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-11-09,4
 28089,28089,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -183645,6 +183664,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28089,28089,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28089,28089,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-11-09,4
+28089,28089,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28089,28089,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28089,28089,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-11-09,4
 28089,28089,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184300,6 +184320,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28099,28099,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28099,28099,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28099,28099,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28099,28099,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28099,28099,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184335,6 +184356,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28099,28099,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28099,28099,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28099,28099,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28099,28099,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28099,28099,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184370,6 +184392,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28099,28099,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28099,28099,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28099,28099,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28099,28099,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28099,28099,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184405,6 +184428,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28099,28099,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28099,28099,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28099,28099,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28099,28099,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28099,28099,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28099,28099,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184570,6 +184594,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28103,28103,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28103,28103,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28103,28103,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28103,28103,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28103,28103,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184599,6 +184624,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28103,28103,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28103,28103,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28103,28103,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28103,28103,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28103,28103,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184628,6 +184654,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28103,28103,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28103,28103,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28103,28103,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28103,28103,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28103,28103,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -184657,6 +184684,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28103,28103,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28103,28103,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28103,28103,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28103,28103,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28103,28103,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28103,28103,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -185441,6 +185469,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28113,28113,usdm-counties,2026,Annual Crabgrass,D3a,2026-11-17,3
 28113,28113,usdm-counties,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28113,28113,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28113,28113,usdm-counties,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28113,28113,usdm-counties,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -185476,6 +185505,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28113,28113,usdm-counties-census-2020,2026,Annual Crabgrass,D3a,2026-11-17,3
 28113,28113,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28113,28113,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28113,28113,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28113,28113,usdm-counties-census-2020,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -185511,6 +185541,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28113,28113,usdm-counties-fsa-lfp,2026,Annual Crabgrass,D3a,2026-11-17,3
 28113,28113,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28113,28113,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28113,28113,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28113,28113,usdm-counties-fsa-lfp,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -185546,6 +185577,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28113,28113,usdm-counties-reported,2026,Annual Crabgrass,D3a,2026-11-17,3
 28113,28113,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28113,28113,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28113,28113,usdm-counties-reported,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28113,28113,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28113,28113,usdm-counties-reported,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -186152,6 +186184,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28121,28121,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28121,28121,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28121,28121,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28121,28121,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28121,28121,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186192,6 +186225,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28121,28121,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28121,28121,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28121,28121,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28121,28121,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28121,28121,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186232,6 +186266,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28121,28121,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28121,28121,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28121,28121,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28121,28121,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28121,28121,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186272,6 +186307,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28121,28121,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28121,28121,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-05-18,4
+28121,28121,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28121,28121,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28121,28121,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-05-18,4
 28121,28121,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186310,6 +186346,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28123,28123,usdm-counties,2026,Annual Ryegrass,D3a,2026-04-21,3
 28123,28123,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties,2026,Full Season Improved Mixed Pasture,D4a,2026-11-17,4
+28123,28123,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28123,28123,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties,2026,Full Season Improved Pasture,D4a,2026-11-17,4
 28123,28123,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186348,6 +186385,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28123,28123,usdm-counties-census-2020,2026,Annual Ryegrass,D3a,2026-04-21,3
 28123,28123,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4a,2026-11-17,4
+28123,28123,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28123,28123,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-census-2020,2026,Full Season Improved Pasture,D4a,2026-11-17,4
 28123,28123,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186386,6 +186424,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28123,28123,usdm-counties-fsa-lfp,2026,Annual Ryegrass,D3a,2026-04-21,3
 28123,28123,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4a,2026-11-17,4
+28123,28123,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28123,28123,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D4a,2026-11-17,4
 28123,28123,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -186424,6 +186463,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28123,28123,usdm-counties-reported,2026,Annual Ryegrass,D3a,2026-04-21,3
 28123,28123,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4a,2026-11-17,4
+28123,28123,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28123,28123,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28123,28123,usdm-counties-reported,2026,Full Season Improved Pasture,D4a,2026-11-17,4
 28123,28123,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -188429,6 +188469,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28147,28147,usdm-counties,2026,Annual Crabgrass,D3a,2026-11-17,3
 28147,28147,usdm-counties,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28147,28147,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28147,28147,usdm-counties,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28147,28147,usdm-counties,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -188462,6 +188503,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28147,28147,usdm-counties-census-2020,2026,Annual Crabgrass,D3a,2026-11-17,3
 28147,28147,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28147,28147,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28147,28147,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28147,28147,usdm-counties-census-2020,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -188495,6 +188537,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28147,28147,usdm-counties-fsa-lfp,2026,Annual Crabgrass,D3a,2026-11-17,3
 28147,28147,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28147,28147,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28147,28147,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28147,28147,usdm-counties-fsa-lfp,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -188528,6 +188571,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28147,28147,usdm-counties-reported,2026,Annual Crabgrass,D3a,2026-11-17,3
 28147,28147,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-11-17,3
+28147,28147,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-12-14,4
 28147,28147,usdm-counties-reported,2026,Full Season Improved Pasture,D2a_2026,2026-11-16,1
 28147,28147,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-11-17,3
 28147,28147,usdm-counties-reported,2026,Native Pasture,D2a_2026,2026-11-16,1
@@ -190030,6 +190074,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28163,28163,usdm-counties,2026,Forage Sorghum,D3a,2026-06-01,3
 28163,28163,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-06-08,4
+28163,28163,usdm-counties,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28163,28163,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-06-08,4
 28163,28163,usdm-counties,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -190077,6 +190122,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28163,28163,usdm-counties-census-2020,2026,Forage Sorghum,D3a,2026-06-01,3
 28163,28163,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-06-08,4
+28163,28163,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28163,28163,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-06-08,4
 28163,28163,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -190124,6 +190170,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28163,28163,usdm-counties-fsa-lfp,2026,Forage Sorghum,D3a,2026-06-01,3
 28163,28163,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-06-08,4
+28163,28163,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28163,28163,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-06-08,4
 28163,28163,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-04-21,3
@@ -190171,6 +190218,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28163,28163,usdm-counties-reported,2026,Forage Sorghum,D3a,2026-06-01,3
 28163,28163,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-06-08,4
+28163,28163,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D4b,2026-12-14,5
 28163,28163,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-04-21,3
 28163,28163,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-06-08,4
 28163,28163,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-04-21,3
