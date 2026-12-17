@@ -183696,6 +183696,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28091,28091,usdm-counties,2026,Annual Crabgrass,D3a,2026-11-24,3
 28091,28091,usdm-counties,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties,2026,Full Season Improved Mixed Pasture,D3a,2026-11-24,3
+28091,28091,usdm-counties,2026,Full Season Improved Mixed Pasture,D3b,2026-12-21,4
 28091,28091,usdm-counties,2026,Full Season Improved Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-11-24,3
 28091,28091,usdm-counties,2026,Native Pasture,D2a_2026,2026-11-23,1
@@ -183726,6 +183727,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28091,28091,usdm-counties-census-2020,2026,Annual Crabgrass,D3a,2026-11-24,3
 28091,28091,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3a,2026-11-24,3
+28091,28091,usdm-counties-census-2020,2026,Full Season Improved Mixed Pasture,D3b,2026-12-21,4
 28091,28091,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-11-24,3
 28091,28091,usdm-counties-census-2020,2026,Native Pasture,D2a_2026,2026-11-23,1
@@ -183756,6 +183758,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28091,28091,usdm-counties-fsa-lfp,2026,Annual Crabgrass,D3a,2026-11-24,3
 28091,28091,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3a,2026-11-24,3
+28091,28091,usdm-counties-fsa-lfp,2026,Full Season Improved Mixed Pasture,D3b,2026-12-21,4
 28091,28091,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-11-24,3
 28091,28091,usdm-counties-fsa-lfp,2026,Native Pasture,D2a_2026,2026-11-23,1
@@ -183786,6 +183789,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 28091,28091,usdm-counties-reported,2026,Annual Crabgrass,D3a,2026-11-24,3
 28091,28091,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3a,2026-11-24,3
+28091,28091,usdm-counties-reported,2026,Full Season Improved Mixed Pasture,D3b,2026-12-21,4
 28091,28091,usdm-counties-reported,2026,Full Season Improved Pasture,D2a_2026,2026-11-23,1
 28091,28091,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-11-24,3
 28091,28091,usdm-counties-reported,2026,Native Pasture,D2a_2026,2026-11-23,1
@@ -362282,12 +362286,14 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48183,48183,usdm-counties,2026,Full Season Improved Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties,2026,Long Season Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties,2026,Long Season Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties,2026,Native Pasture,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties,2026,Native Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties,2026,Native Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties,2026,Native Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties,2026,Native Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties,2026,Short Season Spring Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties,2026,Short Season Spring Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-census-2020,2011,Forage Sorghum,D3a,2011-07-01,2
@@ -362341,12 +362347,14 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48183,48183,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-census-2020,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-census-2020,2026,Long Season Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-census-2020,2026,Long Season Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-census-2020,2026,Native Pasture,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-census-2020,2026,Native Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-census-2020,2026,Native Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-census-2020,2026,Native Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-census-2020,2026,Native Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-census-2020,2026,Short Season Spring Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-census-2020,2026,Short Season Spring Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-fsa-lfp,2011,Forage Sorghum,D3a,2011-07-01,2
@@ -362400,12 +362408,14 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48183,48183,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-fsa-lfp,2026,Native Pasture,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-fsa-lfp,2026,Native Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-fsa-lfp,2026,Native Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-fsa-lfp,2026,Native Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-fsa-lfp,2026,Native Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-fsa-lfp,2026,Short Season Spring Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-fsa-lfp,2026,Short Season Spring Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-reported,2011,Forage Sorghum,D3a,2011-07-01,2
@@ -362459,12 +362469,14 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48183,48183,usdm-counties-reported,2026,Full Season Improved Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-reported,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-reported,2026,Long Season Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-reported,2026,Long Season Small Grains,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-reported,2026,Native Pasture,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-reported,2026,Native Pasture,D2b_2026,2026-05-11,2
 48183,48183,usdm-counties-reported,2026,Native Pasture,D3a,2026-09-29,3
 48183,48183,usdm-counties-reported,2026,Native Pasture,D3b,2026-10-26,4
+48183,48183,usdm-counties-reported,2026,Native Pasture,D4b,2026-12-21,5
 48183,48183,usdm-counties-reported,2026,Short Season Spring Small Grains,D2a_2026,2026-04-20,1
 48183,48183,usdm-counties-reported,2026,Short Season Spring Small Grains,D2b_2026,2026-05-11,2
 48185,48185,usdm-counties,2008,Improved Pasture,D2,2008-08-11,1
@@ -419415,6 +419427,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties,2026,Full Season Improved Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties,2026,Full Season Improved Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties,2026,Full Season Improved Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties,2026,Long Season Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties,2026,Long Season Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties,2026,Long Season Small Grains,D3a,2026-03-31,3
@@ -419423,6 +419436,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties,2026,Native Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties,2026,Native Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties,2026,Native Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties,2026,Native Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties,2026,Short Season Spring Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties,2026,Short Season Spring Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties,2026,Short Season Spring Small Grains,D3a,2026-03-31,3
@@ -419484,6 +419498,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-census-2020,2026,Full Season Improved Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-census-2020,2026,Full Season Improved Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-census-2020,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-census-2020,2026,Long Season Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-census-2020,2026,Long Season Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-census-2020,2026,Long Season Small Grains,D3a,2026-03-31,3
@@ -419492,6 +419507,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-census-2020,2026,Native Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-census-2020,2026,Native Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-census-2020,2026,Native Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-census-2020,2026,Native Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-census-2020,2026,Short Season Spring Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-census-2020,2026,Short Season Spring Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-census-2020,2026,Short Season Spring Small Grains,D3a,2026-03-31,3
@@ -419553,6 +419569,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-fsa-lfp,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-fsa-lfp,2026,Long Season Small Grains,D3a,2026-03-31,3
@@ -419561,6 +419578,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-fsa-lfp,2026,Native Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-fsa-lfp,2026,Native Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-fsa-lfp,2026,Native Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-fsa-lfp,2026,Native Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-fsa-lfp,2026,Short Season Spring Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-fsa-lfp,2026,Short Season Spring Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-fsa-lfp,2026,Short Season Spring Small Grains,D3a,2026-03-31,3
@@ -419622,6 +419640,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-reported,2026,Full Season Improved Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-reported,2026,Full Season Improved Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-reported,2026,Full Season Improved Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-reported,2026,Full Season Improved Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-reported,2026,Long Season Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-reported,2026,Long Season Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-reported,2026,Long Season Small Grains,D3a,2026-03-31,3
@@ -419630,6 +419649,7 @@ FIPS,FSA County,source,Program Year,Pasture Type,Qualifying Drought Event,Qualif
 48423,48423,usdm-counties-reported,2026,Native Pasture,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-reported,2026,Native Pasture,D3a,2026-03-31,3
 48423,48423,usdm-counties-reported,2026,Native Pasture,D3b,2026-04-27,4
+48423,48423,usdm-counties-reported,2026,Native Pasture,D4b,2026-12-21,5
 48423,48423,usdm-counties-reported,2026,Short Season Spring Small Grains,D2a_2026,2026-03-09,1
 48423,48423,usdm-counties-reported,2026,Short Season Spring Small Grains,D2b_2026,2026-03-30,2
 48423,48423,usdm-counties-reported,2026,Short Season Spring Small Grains,D3a,2026-03-31,3
